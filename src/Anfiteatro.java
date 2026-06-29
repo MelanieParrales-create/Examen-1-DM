@@ -1,22 +1,18 @@
 public class Anfiteatro {
-
-    // Atributos privados
     private int idAnfiteatro;
     private String nombre;
     private String ubicacion;
     private int capacidadTotal;
     private double hectareas;
 
-    // Constructor por defecto
-    public Anfiteatro() {}
+    public Anfiteatro() {
+    }
 
-    // Constructor parcializado
     public Anfiteatro(int idAnfiteatro, String nombre) {
         this.idAnfiteatro = idAnfiteatro;
         this.nombre = nombre;
     }
 
-    // Constructor completo
     public Anfiteatro(int idAnfiteatro, String nombre, String ubicacion, int capacidadTotal, double hectareas) {
         this.idAnfiteatro = idAnfiteatro;
         this.nombre = nombre;
@@ -25,19 +21,43 @@ public class Anfiteatro {
         this.hectareas = hectareas;
     }
 
-    // Getters y Setters
-    public int getIdAnfiteatro() { return idAnfiteatro; }
-    public void setIdAnfiteatro(int idAnfiteatro) { this.idAnfiteatro = idAnfiteatro; }
+    public int getIdAnfiteatro() {
+        return this.idAnfiteatro;
+    }
 
-    public String getNombre() { return nombre; }
-    public void setNombre(String nombre) { this.nombre = nombre; }
+    public void setIdAnfiteatro(int idAnfiteatro) {
+        this.idAnfiteatro = idAnfiteatro;
+    }
 
-    public String getUbicacion() { return ubicacion; }
-    public void setUbicacion(String ubicacion) { this.ubicacion = ubicacion; }
+    public String getNombre() {
+        return this.nombre;
+    }
 
-    public int getCapacidadTotal() { return capacidadTotal; }
-    public void setCapacidadTotal(int capacidadTotal) { this.capacidadTotal = capacidadTotal; }
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
 
-    public double getHectareas() { return hectareas; }
-    public void setHectareas(double hectareas) { this.hectareas = hectareas; }
+    public String getUbicacion() {
+        return this.ubicacion;
+    }
+
+    public void setUbicacion(String ubicacion) {
+        this.ubicacion = ubicacion;
+    }
+
+    public int getCapacidadTotal() {
+        return this.capacidadTotal;
+    }
+
+    public void setCapacidadTotal(int capacidadTotal) {
+        this.capacidadTotal = capacidadTotal;
+    }
+
+    public double getHectareas() {
+        return this.hectareas;
+    }
+
+    public void setHectareas(double hectareas) {
+        this.hectareas = hectareas;
+    }
 }
